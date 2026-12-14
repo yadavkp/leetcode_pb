@@ -7,6 +7,7 @@ public:
 
             int val = s[i-1] - 'a';
             val += s[i]-'0';
+           
             s[i] = (val + 'a');
         }
         return s;
